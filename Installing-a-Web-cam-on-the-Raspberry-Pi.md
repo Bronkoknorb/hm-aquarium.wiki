@@ -22,6 +22,7 @@ Configure motion in `/etc/motion/motion.conf`. Values to adapt:
     width 640
     height 480
     framerate 30
+    stream_maxrate 30
 
     # do not save images if motion is detected
     output_pictures off
