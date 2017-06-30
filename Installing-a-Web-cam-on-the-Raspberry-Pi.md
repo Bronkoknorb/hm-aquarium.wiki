@@ -18,3 +18,16 @@ Configure motion in `/etc/motion/motion.conf`. Values to adapt:
 
     # Do not restrict control to localhost
     webcontrol_localhost off
+
+    width 640
+    height 480
+    framerate 30
+
+    # do not save images if motion is detected
+    output_pictures off
+
+    # do not output video if motion is detected
+    ffmpeg_output_movies off
+
+    # display only time in corner, not date
+    text_right %T-%q
